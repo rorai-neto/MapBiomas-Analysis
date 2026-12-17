@@ -1,2 +1,0 @@
-# MapBiomas-Analysis
-
